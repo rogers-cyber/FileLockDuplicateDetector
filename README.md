@@ -4,6 +4,12 @@
 This repository contains the full source code, allowing you to customize **file scanning logic, hash detection, filtering, UI styling, and context menu actions** for personal, learning, or professional file management.
 
 ------------------------------------------------------------
+🌟 SCREENSHOT
+------------------------------------------------------------
+
+<img alt="File Lock & Duplicate Detector Main Interface" src="https://github.com/rogers-cyber/FileLockDuplicateDetector/blob/main/File%20Lock%20%26%20Duplicate%20Detector.jpg" />
+
+------------------------------------------------------------
 🌟 FEATURES
 ------------------------------------------------------------
 
@@ -129,3 +135,4 @@ Website / Contact: https://matetools.gumroad.com
 Distributed as source code.  
 You may use it for personal or educational projects.  
 Redistribution, resale, or commercial use requires explicit permission.
+
